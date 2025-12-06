@@ -1,0 +1,14 @@
+{
+  "watch": ["server.js", "routes", "controllers", "middleware", "config"],
+  "ext": "js,mjs",
+  "ignore": [
+    "analysis_result.json",
+    "semantic_*.json",
+    "Report.txt",
+    "Report.pdf",
+    "alt_doc_marked*.pdf",
+    "alt_doc_marked_page_*.png",
+    "temp_uploads/*",
+    "pipeline_outputs/*"
+  ]
+}
